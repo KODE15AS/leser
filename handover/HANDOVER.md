@@ -27,6 +27,8 @@ Fra Jørn 11.12.2026:
    `raven-platform/README.md`. Drengene viser til normen og kopierer
    den aldri. Det som bare gjelder tjenesten (API, grenser, drift),
    står i `README.md` her.
+4. **Repoet er offentlig hos GitHub** (bekreftet i chat 1). Alt som
+   committes her, kan leses av alle.
 
 ## Ikke besluttet
 
@@ -46,6 +48,29 @@ overleveringen, og er forslag.
 - [ ] **Nettet, porten og web-UI-et** (norm «container»: hver drengr
       skal primært ha et web-UI på `https://<drengr>.kode15.app`).
 - [ ] **Rekkefølgen drengene flyttes over i.**
+
+### Merknader fra chat 1
+
+Skrevet 11.12.2026 etter lesing av overleveringen og RAVEN-normene.
+Dette er merknader til punktene over, ikke beslutninger. Det
+overleveringen sier om de andre repoene, er ikke kontrollert, bortsett
+fra at Cadifai kjører tesseract som kommando (`cdfy_dok/ocr.py`).
+
+- **Språket:** norm «stack» sier Rust primært, og Python der modne
+  Python-biblioteker trengs. Lesingen går gjennom kommandoer (poppler,
+  pandoc, tesseract), ikke biblioteker, og `innboks.rs` i Ravnkodr er
+  allerede prøvd. Det taler for Rust.
+- **Normen:** utkastet navngir verktøy og kommandoer. De andre normene
+  er generelle, og lar detaljene bo i repoet som eier dem. Når Leser er
+  i drift, kan normen trolig krympe til «bruk `leser`», med resten i
+  `README.md` her. Overgangsregelen gir avvik fra første dag i de to
+  `raven-project`-repoene, som overleveringen selv påpeker.
+- **Nettet:** norm «container» sier at `enhetsnett` er drengenes felles
+  møteplass. Skal Leser nås på `drengr-nett`, er det en endring i
+  normen og ikke et valg i dette repoet.
+- **Journalføring:** overleveringen nevner ikke norm «journalføring».
+  Kall til Leser krysser en drengr-grense. Det må avgjøres om de
+  journalføres, eller regnes som telemetri.
 
 ## Punkter
 
