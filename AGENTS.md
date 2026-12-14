@@ -11,7 +11,21 @@ Markdown ut. Én drengr: ett repo, én container (norm «container»).
 
 Drengen er ikke bygget ennå. Det finnes ingen kode og ingen container.
 
-## Handover
+## To flater
 
-Start med `handover/HANDOVER.md` (målbildet) og siste daterte handover
-(tilstanden): «les handover» (norm «handover»).
+Denne fila leses både i Ravnkodr (Zoo Code) og i Cursor. Leser bygges som
+Prosjekt i Ravnkodr.
+
+- **I Ravnkodr:** reglene kommer fra Ravnkodr. Containeren bygges med
+  verktøyet `bygg`, når den finnes.
+- **I Cursor:** reglene er `~/AGENTS.md` og `~/.cursor/rules/`.
+
+## Handover, Sigma og planer
+
+Start med `handover/HANDOVER.md` (målbildet). Tilstanden står i den
+nyeste Σ-en i `docs/sigma-historikk/`, eller i siste daterte fil i
+`handover/` når den er nyere.
+
+Reglene for Σ og planer står i `docs/sigma-og-planer.md` i
+`KODE15AS/ravnkodr`. En overlevering i `handover/` skrives bare når
+brukeren ber om det.
