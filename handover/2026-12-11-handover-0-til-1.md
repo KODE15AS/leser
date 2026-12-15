@@ -31,8 +31,8 @@ Funnet med søk i `~/dev` 11.12.2026:
 | `cadifai` | `arbeidsflate/dok/cdfy_dok/` (`pdf.py`, `ocr.py`, `filtype.py`, `skann.py`, `mottak.py`) | poppler og tesseract |
 | `ravnkodr` | `tjener/src/innboks.rs` | poppler og pandoc |
 | `regnskapssjef` | `scripts/sorter-post.py` | `pdftotext -layout` |
-| `raven-project-a-kclaslibrary` | `python/tools/pdf_reader.py` | pdfplumber |
-| `raven-project-d-stackup` | `python/tools/pdf_reader.py` | pdfplumber |
+| `raven-project-a-kclaslibrary` (Slettet 15 des 2026 v Jørn) | `python/tools/pdf_reader.py` | pdfplumber |
+| `raven-project-d-stackup` (Slettet 15 des 2026 v Jørn) | `python/tools/pdf_reader.py` | pdfplumber |
 
 Søket gjaldt kode og avhengigheter. Drengr som får PDF lest av en
 ekstern tjeneste, er ikke lett etter.
